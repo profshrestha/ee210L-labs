@@ -6,39 +6,19 @@ Check Canvas for deliverables, deadlines, and grading rubric.
 
 ## Labs
 
-The release order is the one in the `main` branch README, and the `#` column below follows it.
-Folder names still carry the number each lab had when it was drafted, so a folder is renamed at
-the point it is released. Labs 1 through 7 are already out and live on `main`.
+All ten labs in the release plan are out and live on `main`, each with its lab page, report PDF
+and report source. A released lab takes those three files to `main`, and its draft copy here is
+deleted.
 
-| # | Lab | Draft folder | Key Parts |
-|---|-----|---|-----------|
-| 8 | Decoders and Encoders | under review in `teaching-prep` | 74LS138, 74LS148 |
-| 9 | Latches and Flip-Flops | under review in `teaching-prep` | 74LS279, 74LS74, 74LS73 |
-| 10 | Shift Registers and Counters | under review in `teaching-prep` | 74LS194, 74LS163 |
-| 11 | [Counters and Memory on the FPGA](labs/lab-11-counters-and-memory-on-fpga/README.md) | `lab-11-...`, **blocked**, see below | PYNQ-Z2 |
-
-Labs 8 through 10 have been renumbered, re-rendered and are under review in
-`teaching-prep/210L/`. Their report sources stay here in [`report-src/`](report-src/) next
-to `report.css`.
-
-**Lab 11 is blocked.** As drafted it asks students to bring `counter4.v`, `shift4.v` and a ring
-counter written in the old Lab 9, and it links to the old Lab 10 for constraints files. Both of
-those labs, and the old Lab 8, are the Verilog and first-FPGA labs that the current release plan
-drops. Releasing Lab 11 as it stands would ask for work that is never assigned. It needs either
-those labs put back, or a rewrite that reaches the board without them.
-
-Each lab's report PDF is rendered from HTML in [`report-src/`](report-src/). A released lab
-takes three files to `main`: the lab page, the report PDF, and that HTML. Until then all three
-stay here.
-
-**This branch holds only unreleased material.** Once a lab is released to `main`, or moved
-to `teaching-prep` for review, its draft copy here is deleted. Keeping a second copy around
-is how an edit ends up in the wrong file, and labs 8 to 10 had already drifted apart from
-their reviewed copies before this was cleaned up.
+**This branch holds only unreleased material.** Keeping a second copy around is how an edit
+ends up in the wrong file, and labs 8 to 10 had already drifted apart from their reviewed
+copies before this was cleaned up.
 
 ### Drafted but not in the release plan
 
-These predate the current sequence and are held in case the plan changes.
+These are held in case the plan changes. Folder names carry the number each lab had when it was
+drafted. Their report PDFs are rendered from HTML in [`report-src/`](report-src/), next to
+`report.css`.
 
 | Lab | Draft folder |
 |-----|---|
@@ -46,12 +26,18 @@ These predate the current sequence and are held in case the plan changes.
 | [Combinational Logic in Verilog](labs/lab-08-combinational-logic-in-verilog/README.md) | `lab-08-...` |
 | [Sequential Logic in Verilog](labs/lab-09-sequential-logic-in-verilog/README.md) | `lab-09-...` |
 | [First FPGA Design](labs/lab-10-first-fpga-design/README.md) | `lab-10-...` |
+| [Counters and Memory on the FPGA](labs/lab-11-counters-and-memory-on-fpga/README.md) | `lab-11-...`, removed from the plan on 2026-11-30 |
+
+Lab 11 cannot come back on its own. As drafted it asks students to bring `counter4.v`, `shift4.v`
+and a ring counter written in the old Lab 9, and it links to the old Lab 10 for constraints
+files. Bringing it back means restoring the three labs above it, or rewriting it to reach the
+board without them.
 
 ## Lab Equipment
 
 Each station has a digital multimeter (DMM), DC power supply, oscilloscope, function generator, and a computer with a Verilog toolchain.
 
-Labs 8 and 9 are simulation only. Labs 10 and 11 use the **PYNQ-Z2** board (Xilinx Zynq XC7Z020, part `xc7z020clg400-1`) with Vivado.
+Of the archived drafts, the two Verilog labs are simulation only, and the first FPGA lab and Lab 11 use the **PYNQ-Z2** board (Xilinx Zynq XC7Z020, part `xc7z020clg400-1`) with Vivado.
 
 ## Parts Kit
 
