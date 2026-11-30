@@ -16,17 +16,13 @@ Check Canvas for deliverables, deadlines, and grading rubric.
 | 6 | [Adders and Comparators](labs/lab-06-adders-and-comparators/README.md) | 74LS283, 74LS85 |
 | 7 | [Multiplexers and Demultiplexers](labs/lab-07-multiplexers-and-demultiplexers/README.md) | 74LS151, 74LS138 |
 | 8 | [Decoders and Encoders](labs/lab-08-decoders-and-encoders/README.md) | 74LS138, 74LS148 |
-| 9 | Latches and Flip-Flops | 74LS279, 74LS74, 74LS73 |
-| 10 | Shift Registers and Counters | 74LS194, 74LS163, 74LS90 |
-| 11 | Counters on the FPGA | PYNQ-Z2 |
-
-Labs unlock here as the semester progresses.
+| 9 | [Latches and Flip-Flops](labs/lab-09-latches-and-flip-flops/README.md) | 74LS279, 74LS74, 74LS73 |
+| 10 | [Shift Registers and Counters](labs/lab-10-shift-registers-and-counters/README.md) | 74LS194, 74LS163 |
 
 ## Lab Equipment
 
-Each station has a digital multimeter (DMM), DC power supply, oscilloscope, function generator, and a computer with a Verilog toolchain.
-
-Lab 11 uses the **PYNQ-Z2** board (Xilinx Zynq XC7Z020, part `xc7z020clg400-1`) with Vivado. Labs 2 through 10 are breadboard labs built from the parts kit.
+Each station has a digital multimeter (DMM), DC power supply, oscilloscope, and function generator.
+Every lab is built on a breadboard from the parts kit.
 
 ## Parts Kit
 
@@ -50,11 +46,10 @@ Lab 11 uses the **PYNQ-Z2** board (Xilinx Zynq XC7Z020, part `xc7z020clg400-1`) 
 | 74LS279 | Quad SR latch |
 | 74LS283 | 4-bit full adder |
 
-Lab 7 also needs **3 LEDs and 3 resistors of 470 Ω**. Later labs reuse them, so keep them
-with the kit.
+Lab 7 also needs **3 LEDs and 3 resistors of 470 Ω**.
 
 ## Before Every Lab
 
 1. Read the lab instructions and work through any pre-lab calculations **before** you arrive.
-2. Submit the pre-lab on Canvas before lab begins.
+2. Where a lab has a pre-lab, submit it on Canvas before lab begins.
 3. **Bring your own breadboard, jumper wires, and parts kit.** These are not supplied in lab.
