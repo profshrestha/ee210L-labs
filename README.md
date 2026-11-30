@@ -14,7 +14,7 @@ the point it is released. Labs 1 through 7 are already out and live on `main`.
 |---|-----|---|-----------|
 | 8 | Decoders and Encoders | under review in `teaching-prep` | 74LS138, 74LS148 |
 | 9 | Latches and Flip-Flops | under review in `teaching-prep` | 74LS279, 74LS74, 74LS73 |
-| 10 | Shift Registers and Counters | under review in `teaching-prep` | 74LS194, 74LS163, 74LS90 |
+| 10 | Shift Registers and Counters | under review in `teaching-prep` | 74LS194, 74LS163 |
 | 11 | [Counters and Memory on the FPGA](labs/lab-11-counters-and-memory-on-fpga/README.md) | `lab-11-...`, **blocked**, see below | PYNQ-Z2 |
 
 Labs 8 through 10 have been renumbered, re-rendered and are under review in
